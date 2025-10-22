@@ -1,0 +1,12 @@
+{
+  "name": "docker-ci-cd-demo",
+  "version": "1.0.0",
+  "description": "Simple Node.js HTTP Server for Docker CI/CD demo",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Prem kumar.S",
+  "license": "ISC",
+  "keywords": []
+}
